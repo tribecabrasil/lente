@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>Lente</string>
+    <key>CFBundleDisplayName</key>
+    <string>Lente</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.tripaulx.lente</string>
+    <key>CFBundleExecutable</key>
+    <string>Lente</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>pt-BR</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+    <key>LSApplicationCategoryType</key>
+    <string>public.app-category.video</string>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSPrincipalClass</key>
+    <string>NSApplication</string>
+    <key>NSCameraUsageDescription</key>
+    <string>O Lente usa a câmera para gravar seus vídeos verticais e conferir se o rosto está enquadrado.</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>O Lente usa o microfone para gravar o áudio dos seus vídeos.</string>
+    <key>NSCameraUseContinuityCameraDeviceType</key>
+    <true/>
+    <key>NSLocalNetworkUsageDescription</key>
+    <string>O Lente usa a rede local para mostrar a imagem da câmera no seu iPhone, quando você liga essa opção.</string>
+</dict>
+</plist>
